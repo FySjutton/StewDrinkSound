@@ -1,7 +1,7 @@
 {
   "required": true,
   "package": "avox.stewdrinksound.mixin",
-  "compatibilityLevel": "JAVA_17",
+  "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ItemMixin"
   ],
