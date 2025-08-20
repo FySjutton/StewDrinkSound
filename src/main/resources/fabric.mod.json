@@ -1,34 +1,24 @@
 {
 	"schemaVersion": 1,
-	"id": "stewsound",
+	"id": "stewdrinksound",
 	"version": "${version}",
-	"name": "StewSound",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "StewDrinkSound",
+	"description": "Stews now make drinking sounds instead of eating sounds!",
 	"authors": [
-		"Me!"
+		"Fy17"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/FySjutton/StewDrinkSound"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/stewsound/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"avox.stewsound.StewSound"
-		]
-	},
+	"license": "Fy17 Project License",
+	"icon": "assets/stewdrinksound/mod_icon.png",
+	"environment": "client",
 	"mixins": [
-		"stewsound.mixins.json"
+		"stewdrinksound.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.17.2",
-		"minecraft": "~1.20",
-		"java": ">=21",
-		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
+		"fabricloader": ">=0.15.0",
+		"minecraft": ">=1.20",
+		"java": ">=21"
 	}
 }

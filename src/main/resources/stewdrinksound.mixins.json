@@ -1,9 +1,8 @@
 {
   "required": true,
-  "package": "avox.stewsound.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "package": "avox.stewdrinksound.mixin",
+  "compatibilityLevel": "JAVA_17",
   "mixins": [
-    "ExampleMixin",
     "ItemMixin"
   ],
   "injectors": {
@@ -11,5 +10,5 @@
   },
   "overwrites": {
     "requireAnnotations": true
-	}
+  }
 }

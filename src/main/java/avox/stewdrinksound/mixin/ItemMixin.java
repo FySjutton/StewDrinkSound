@@ -1,17 +1,14 @@
-package avox.stewsound.mixin;
+package avox.stewdrinksound.mixin;
 
 import net.minecraft.item.Item;
-import net.minecraft.item.Items;
 import net.minecraft.item.StewItem;
 import net.minecraft.item.SuspiciousStewItem;
-import net.minecraft.server.MinecraftServer;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Item.class)
