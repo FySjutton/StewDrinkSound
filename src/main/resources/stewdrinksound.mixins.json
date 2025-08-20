@@ -3,7 +3,8 @@
   "package": "avox.stewdrinksound.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ItemMixin"
+    "ConsumableComponentBuilderMixin",
+    "ConsumableComponentMixin"
   ],
   "injectors": {
     "defaultRequire": 1
